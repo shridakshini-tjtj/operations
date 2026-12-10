@@ -1,0 +1,21 @@
+### GET all items
+GET http://localhost:3000/items
+
+### POST new item
+POST http://localhost:3000/items
+Content-Type: application/json
+
+{
+  "name": "Marker"
+}
+
+### PUT update item 1
+PUT http://localhost:3000/items/1
+Content-Type: application/json
+
+{
+  "name": "Updated Notebook"
+}
+
+### DELETE item 2
+DELETE http://localhost:3000/items/2
