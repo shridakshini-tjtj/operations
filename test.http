@@ -9,13 +9,13 @@ Content-Type: application/json
   "name": "Marker"
 }
 
-### PUT update item 1
-PUT http://localhost:3000/items/1
+### PUT update item (replace <item_id> with _id from POST response)
+PUT http://localhost:3000/items/<item_id>
 Content-Type: application/json
 
 {
-  "name": "Updated Notebook"
+  "name": "Updated Marker"
 }
 
-### DELETE item 2
-DELETE http://localhost:3000/items/2
+### DELETE item (replace <item_id> with _id from POST response)
+DELETE http://localhost:3000/items/<item_id>
